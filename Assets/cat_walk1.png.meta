@@ -1,0 +1,3330 @@
+fileFormatVersion: 2
+guid: 665b3849c87c4d048a03fd276700542c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5459970975151247166
+    second: cat_walk1_0
+  - first:
+      213: -4522309961795860270
+    second: cat_walk1_1
+  - first:
+      213: 2550151089398987990
+    second: cat_walk1_2
+  - first:
+      213: 4780260491013256965
+    second: cat_walk1_3
+  - first:
+      213: 5730199126710167273
+    second: cat_walk1_4
+  - first:
+      213: -4933951201690676175
+    second: cat_walk1_5
+  - first:
+      213: 6734086870609848828
+    second: cat_walk1_6
+  - first:
+      213: 8592131828411486673
+    second: cat_walk1_7
+  - first:
+      213: -6111631805617146235
+    second: cat_walk1_8
+  - first:
+      213: 817895969172345691
+    second: cat_walk1_9
+  - first:
+      213: 1723268308122895299
+    second: cat_walk1_10
+  - first:
+      213: -4196487363668551244
+    second: cat_walk1_11
+  - first:
+      213: -5258389207002386267
+    second: cat_walk1_12
+  - first:
+      213: -1039298821862261595
+    second: cat_walk1_13
+  - first:
+      213: -5340438141884086677
+    second: cat_walk1_14
+  - first:
+      213: -5786017790248007696
+    second: cat_walk1_15
+  - first:
+      213: -8631475869892033664
+    second: cat_walk1_16
+  - first:
+      213: 4499643647119261759
+    second: cat_walk1_17
+  - first:
+      213: 9214453640192611963
+    second: cat_walk1_18
+  - first:
+      213: 5636858271318666546
+    second: cat_walk1_19
+  - first:
+      213: 1410091885199709008
+    second: cat_walk1_20
+  - first:
+      213: -5511490194973837424
+    second: cat_walk1_21
+  - first:
+      213: 6118602659032693754
+    second: cat_walk1_22
+  - first:
+      213: -536969286622648689
+    second: cat_walk1_23
+  - first:
+      213: 3359518340232443103
+    second: cat_walk1_24
+  - first:
+      213: -4186294614416899293
+    second: cat_walk1_25
+  - first:
+      213: 475579801200025954
+    second: cat_walk1_26
+  - first:
+      213: 8366762140924102864
+    second: cat_walk1_27
+  - first:
+      213: -1452519251213901938
+    second: cat_walk1_28
+  - first:
+      213: -2528324542680427093
+    second: cat_walk1_29
+  - first:
+      213: -5061667813295243336
+    second: cat_walk1_30
+  - first:
+      213: -4973673663384569840
+    second: cat_walk1_31
+  - first:
+      213: 6881950348722039859
+    second: cat_walk1_32
+  - first:
+      213: -7649211168615024947
+    second: cat_walk1_33
+  - first:
+      213: 2036594835611538617
+    second: cat_walk1_34
+  - first:
+      213: 5187687109579190806
+    second: cat_walk1_35
+  - first:
+      213: 1955749734732230730
+    second: cat_walk1_36
+  - first:
+      213: -8718457444752301276
+    second: cat_walk1_37
+  - first:
+      213: -6172719747513958744
+    second: cat_walk1_38
+  - first:
+      213: 7909738345703835738
+    second: cat_walk1_39
+  - first:
+      213: -6476477447852237127
+    second: cat_walk1_40
+  - first:
+      213: 4561037383121267144
+    second: cat_walk1_41
+  - first:
+      213: -8914334288183268132
+    second: cat_walk1_42
+  - first:
+      213: -3044686108102188335
+    second: cat_walk1_43
+  - first:
+      213: -2145183110774508042
+    second: cat_walk1_44
+  - first:
+      213: -4318945028044836020
+    second: cat_walk1_45
+  - first:
+      213: 5694184680173770821
+    second: cat_walk1_46
+  - first:
+      213: 3063096997931121523
+    second: cat_walk1_47
+  - first:
+      213: -1599138023336877629
+    second: cat_walk1_48
+  - first:
+      213: 4025418177246389035
+    second: cat_walk1_49
+  - first:
+      213: -8457232176952121305
+    second: cat_walk1_50
+  - first:
+      213: 3037826402034890506
+    second: cat_walk1_51
+  - first:
+      213: 532866178992959497
+    second: cat_walk1_52
+  - first:
+      213: 1692593874975499240
+    second: cat_walk1_53
+  - first:
+      213: -5025118719037210051
+    second: cat_walk1_54
+  - first:
+      213: -4525882220986873099
+    second: cat_walk1_55
+  - first:
+      213: 7877099939115346954
+    second: cat_walk1_56
+  - first:
+      213: 2855047944624424153
+    second: cat_walk1_57
+  - first:
+      213: -913052143507597008
+    second: cat_walk1_58
+  - first:
+      213: 4975290430556709322
+    second: cat_walk1_59
+  - first:
+      213: -1991359522173277714
+    second: cat_walk1_60
+  - first:
+      213: -8522641653727375807
+    second: cat_walk1_61
+  - first:
+      213: 4131729638891406298
+    second: cat_walk1_62
+  - first:
+      213: -2703401334472159686
+    second: cat_walk1_63
+  - first:
+      213: 602784117312213972
+    second: cat_walk1_64
+  - first:
+      213: -5516196490244505324
+    second: cat_walk1_65
+  - first:
+      213: -7366495787041810575
+    second: cat_walk1_66
+  - first:
+      213: -6567944011915902841
+    second: cat_walk1_67
+  - first:
+      213: -2463395138068149821
+    second: cat_walk1_68
+  - first:
+      213: -5107944997470634833
+    second: cat_walk1_69
+  - first:
+      213: 3920516535544023831
+    second: cat_walk1_70
+  - first:
+      213: -7845614739605585997
+    second: cat_walk1_71
+  - first:
+      213: -5543295215386552883
+    second: cat_walk1_72
+  - first:
+      213: 1970863482735987211
+    second: cat_walk1_73
+  - first:
+      213: -4268830742511586516
+    second: cat_walk1_74
+  - first:
+      213: -4799062840467438069
+    second: cat_walk1_75
+  - first:
+      213: 1623100424467496829
+    second: cat_walk1_76
+  - first:
+      213: 2088950688884138320
+    second: cat_walk1_77
+  - first:
+      213: -3348445678944205164
+    second: cat_walk1_78
+  - first:
+      213: -7082024634272558591
+    second: cat_walk1_79
+  - first:
+      213: -815036468062587285
+    second: cat_walk1_80
+  - first:
+      213: 170786278081362442
+    second: cat_walk1_81
+  - first:
+      213: 4529071297528470498
+    second: cat_walk1_82
+  - first:
+      213: 2782469094489776972
+    second: cat_walk1_83
+  - first:
+      213: 6698836294193106124
+    second: cat_walk1_84
+  - first:
+      213: 463697458751942804
+    second: cat_walk1_85
+  - first:
+      213: -8622970188210716364
+    second: cat_walk1_86
+  - first:
+      213: -8740457672093347760
+    second: cat_walk1_87
+  - first:
+      213: 2312496906059413399
+    second: cat_walk1_88
+  - first:
+      213: -8961260503970280608
+    second: cat_walk1_89
+  - first:
+      213: -8478959798839869748
+    second: cat_walk1_90
+  - first:
+      213: -5887772525748107147
+    second: cat_walk1_91
+  - first:
+      213: -6913642011192361759
+    second: cat_walk1_92
+  - first:
+      213: 3561754636302442290
+    second: cat_walk1_93
+  - first:
+      213: -6540343234984768656
+    second: cat_walk1_94
+  - first:
+      213: 8148206440265742635
+    second: cat_walk1_95
+  - first:
+      213: -8018967186615396311
+    second: cat_walk1_96
+  - first:
+      213: -4107947669067968507
+    second: cat_walk1_97
+  - first:
+      213: -5571154607102056776
+    second: cat_walk1_98
+  - first:
+      213: -8517254751468259008
+    second: cat_walk1_99
+  - first:
+      213: 7290101801691829477
+    second: cat_walk1_100
+  - first:
+      213: -1107242630866432004
+    second: cat_walk1_101
+  - first:
+      213: 5953880816734686060
+    second: cat_walk1_102
+  - first:
+      213: -1754710854827217565
+    second: cat_walk1_103
+  - first:
+      213: 8953745973312304356
+    second: cat_walk1_104
+  - first:
+      213: 4989352385044590406
+    second: cat_walk1_105
+  - first:
+      213: -8015438922776123132
+    second: cat_walk1_106
+  - first:
+      213: 7609623201561403592
+    second: cat_walk1_107
+  - first:
+      213: -4086032418271390143
+    second: cat_walk1_108
+  - first:
+      213: -7393592328658413272
+    second: cat_walk1_109
+  - first:
+      213: -1123527971346689240
+    second: cat_walk1_110
+  - first:
+      213: 1721734092639856917
+    second: cat_walk1_111
+  - first:
+      213: -3514484127322663252
+    second: cat_walk1_112
+  - first:
+      213: -1207255155232871323
+    second: cat_walk1_113
+  - first:
+      213: -5126158050201656201
+    second: cat_walk1_114
+  - first:
+      213: 444834340029164198
+    second: cat_walk1_115
+  - first:
+      213: 2661382246948267419
+    second: cat_walk1_116
+  - first:
+      213: -472439671780447500
+    second: cat_walk1_117
+  - first:
+      213: 8175424100644977640
+    second: cat_walk1_118
+  - first:
+      213: 4219691967912248966
+    second: cat_walk1_119
+  - first:
+      213: 1504058818173318833
+    second: cat_walk1_120
+  - first:
+      213: 6521546132805001217
+    second: cat_walk1_121
+  - first:
+      213: -487250269004132284
+    second: cat_walk1_122
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 800
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cat_walk1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f45d97ca6b5cb40800000000000000
+      internalID: 5459970975151247166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_1
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 853
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d882facc078d31c0800000000000000
+      internalID: -4522309961795860270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_2
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1019
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcb33f87e4f36320800000000000000
+      internalID: 2550151089398987990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_3
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 994
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507fda4f695e65240800000000000000
+      internalID: 4780260491013256965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_4
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 981
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e620dfeeb1c58f40800000000000000
+      internalID: 5730199126710167273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_5
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 948
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1349d14f585178bb0800000000000000
+      internalID: -4933951201690676175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_6
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 791
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf962518458447d50800000000000000
+      internalID: 6734086870609848828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 790
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d15bc7ff526d3770800000000000000
+      internalID: 8592131828411486673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 796
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586f53ce04f1f2ba0800000000000000
+      internalID: -6111631805617146235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_9
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 790
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53ddb1fc00c95b00800000000000000
+      internalID: 817895969172345691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 778
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c38a5e55674ae710800000000000000
+      internalID: 1723268308122895299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_11
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 784
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9de180af413c5c0800000000000000
+      internalID: -4196487363668551244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 779
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0ffd950e27607b0800000000000000
+      internalID: -5258389207002386267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 778
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acfa6b5a3ba391f0800000000000000
+      internalID: -1039298821862261595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 687
+        width: 49
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b664d080ec3f2e5b0800000000000000
+      internalID: -5340438141884086677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_15
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 773
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f74d24b97fe3bfa0800000000000000
+      internalID: -5786017790248007696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_16
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 768
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083cab78d66d63880800000000000000
+      internalID: -8631475869892033664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 750
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3003629e02f17e30800000000000000
+      internalID: 4499643647119261759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 751
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b765cf6f3c050ef70800000000000000
+      internalID: 9214453640192611963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_19
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 748
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23deb2f7bb42a3e40800000000000000
+      internalID: 5636858271318666546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_20
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 725
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0535dfd3917a19310800000000000000
+      internalID: 1410091885199709008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_21
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 723
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09739896ed04383b0800000000000000
+      internalID: -5511490194973837424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_22
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 732
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb776d53b4a9e450800000000000000
+      internalID: 6118602659032693754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_23
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 719
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86ef8f574d4c88f0800000000000000
+      internalID: -536969286622648689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_24
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 711
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4f6f581286f9e20800000000000000
+      internalID: 3359518340232443103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_25
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 720
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323cc866a3b47e5c0800000000000000
+      internalID: -4186294614416899293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_26
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 704
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261e0e83f49999600800000000000000
+      internalID: 475579801200025954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 686
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8c7f196d5bc1470800000000000000
+      internalID: 8366762140924102864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_28
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 690
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f9af1df6d97dbe0800000000000000
+      internalID: -1452519251213901938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 676
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba591ac593699ecd0800000000000000
+      internalID: -2528324542680427093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_30
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 679
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf328111f751c9b0800000000000000
+      internalID: -5061667813295243336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_31
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 674
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0183f31a726f9fab0800000000000000
+      internalID: -4973673663384569840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_32
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 674
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ce3794169918f50800000000000000
+      internalID: 6881950348722039859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_33
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 480
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc630ca28fa88d590800000000000000
+      internalID: -7649211168615024947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_34
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 470
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b455007630734c10800000000000000
+      internalID: 2036594835611538617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_35
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 450
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612375cc0fd5ef740800000000000000
+      internalID: 5187687109579190806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_36
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 438
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4077409508342b10800000000000000
+      internalID: 1955749734732230730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_37
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 436
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423ed287521d10780800000000000000
+      internalID: -8718457444752301276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_38
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 435
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae34671818165aa0800000000000000
+      internalID: -6172719747513958744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_39
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 420
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5886f92e1905cd60800000000000000
+      internalID: 7909738345703835738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_40
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 410
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be50f4331eee16a0800000000000000
+      internalID: -6476477447852237127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_41
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 398
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c96834a55f0c4f30800000000000000
+      internalID: 4561037383121267144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_42
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 255
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc60cfe13ce94480800000000000000
+      internalID: -8914334288183268132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_43
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 230
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2a00abd1a1fb5d0800000000000000
+      internalID: -3044686108102188335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_44
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 224
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f53e109357ca32e0800000000000000
+      internalID: -2145183110774508042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_45
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 230
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43b2f631660014c0800000000000000
+      internalID: -4318945028044836020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_46
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 226
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5489a3b2ccec50f40800000000000000
+      internalID: 5694184680173770821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_47
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 224
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bff3a9d7e428a20800000000000000
+      internalID: 3063096997931121523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_48
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 216
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c16f2cb078bec9e0800000000000000
+      internalID: -1599138023336877629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_49
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 221
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23eb2f21882dd730800000000000000
+      internalID: 4025418177246389035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_50
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 220
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728e3c5b420e1aa80800000000000000
+      internalID: -8457232176952121305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_51
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 213
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07b79e7407882a20800000000000000
+      internalID: 3037826402034890506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_52
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 199
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900f1bf67fe156700800000000000000
+      internalID: 532866178992959497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_53
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 197
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3aaea592d4d7710800000000000000
+      internalID: 1692593874975499240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_54
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 194
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d320f953621334ab0800000000000000
+      internalID: -5025118719037210051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_55
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 191
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa42d26916d031c0800000000000000
+      internalID: -4525882220986873099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_56
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 174
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ca833f8a4115d60800000000000000
+      internalID: 7877099939115346954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_57
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 182
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d44c0c9afa2f9720800000000000000
+      internalID: 2855047944624424153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_58
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 178
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03912dcb9ef2453f0800000000000000
+      internalID: -913052143507597008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_59
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 180
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1abbf4948cb0540800000000000000
+      internalID: 4975290430556709322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_60
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 180
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee925c4b0154d54e0800000000000000
+      internalID: -1991359522173277714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_61
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 173
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ec1a1229e79b980800000000000000
+      internalID: -8522641653727375807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_62
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 170
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3431a373ad65930800000000000000
+      internalID: 4131729638891406298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_63
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e487d3fc69b7ad0800000000000000
+      internalID: -2703401334472159686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_64
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 161
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d354a406f48d5800800000000000000
+      internalID: 602784117312213972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_65
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 166
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41148b7a4888273b0800000000000000
+      internalID: -5516196490244505324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_66
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 160
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17716fd6c13f4c990800000000000000
+      internalID: -7366495787041810575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_67
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 164
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780491938b9f9d4a0800000000000000
+      internalID: -6567944011915902841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_68
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 163
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9060e6c2340ddd0800000000000000
+      internalID: -2463395138068149821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_69
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 156
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac778d761fec19b0800000000000000
+      internalID: -5107944997470634833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_70
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 156
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b852d6409786630800000000000000
+      internalID: 3920516535544023831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_71
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 154
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf7d3156f6ce1390800000000000000
+      internalID: -7845614739605585997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_72
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 148
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc513c90f524213b0800000000000000
+      internalID: -5543295215386552883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_73
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 140
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a844d35e9e95b10800000000000000
+      internalID: 1970863482735987211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_74
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 149
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2374529e0112c4c0800000000000000
+      internalID: -4268830742511586516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_75
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06492be5cd466db0800000000000000
+      internalID: -4799062840467438069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_76
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 140
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fbb2b8c39668610800000000000000
+      internalID: 1623100424467496829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_77
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 135
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0512f3475917dfc10800000000000000
+      internalID: 2088950688884138320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_78
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 129
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496c6d4556ee781d0800000000000000
+      internalID: -3348445678944205164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_79
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 138
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1025e970e1897bd90800000000000000
+      internalID: -7082024634272558591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_80
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 134
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66f32a86a860b4f0800000000000000
+      internalID: -815036468062587285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_81
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 128
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0afc8d0731ce5200800000000000000
+      internalID: 170786278081362442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_82
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 123
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb1a9b595e7ade30800000000000000
+      internalID: 4529071297528470498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_83
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 126
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43e09736e05d9620800000000000000
+      internalID: 2782469094489776972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_84
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccccfdb1e1c07fc50800000000000000
+      internalID: 6698836294193106124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_85
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 128
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4903928c1626f6600800000000000000
+      internalID: 463697458751942804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_86
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 118
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431caeedc4e055880800000000000000
+      internalID: -8622970188210716364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_87
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 120
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050d9806e08a3b680800000000000000
+      internalID: -8740457672093347760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_88
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 114
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7977cd51fa3a71020800000000000000
+      internalID: 2312496906059413399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_89
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 116
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b0d19ec0533a380800000000000000
+      internalID: -8961260503970280608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_90
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 105
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccef4558cfea45a80800000000000000
+      internalID: -8478959798839869748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_91
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 111
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578ca74251e6a4ea0800000000000000
+      internalID: -5887772525748107147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_92
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 102
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec79aa883fcd00a0800000000000000
+      internalID: -6913642011192361759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_93
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f58e188f4ed6130800000000000000
+      internalID: 3561754636302442290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_94
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 97
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b8a91ea780c35a0800000000000000
+      internalID: -6540343234984768656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_95
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 97
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29f69c169e341170800000000000000
+      internalID: 8148206440265742635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_96
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 97
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928964084d7e6b090800000000000000
+      internalID: -8018967186615396311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_97
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 94
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5005f4d1c53adf6c0800000000000000
+      internalID: -4107947669067968507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_98
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6a6eee6684fa2b0800000000000000
+      internalID: -5571154607102056776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_99
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 90
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049f93d0ee1acc980800000000000000
+      internalID: -8517254751468259008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_100
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 96
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4d64ac6f4ab2560800000000000000
+      internalID: 7290101801691829477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_101
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 100
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff890391b842a0f0800000000000000
+      internalID: -1107242630866432004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_102
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bcb7cce0f60a250800000000000000
+      internalID: 5953880816734686060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_103
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 85
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d608e36c306a7e0800000000000000
+      internalID: -1754710854827217565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_104
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 58
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e43d541688124c70800000000000000
+      internalID: 8953745973312304356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_105
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 66
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fa4d93f8dbd3540800000000000000
+      internalID: 4989352385044590406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_106
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 58
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409e61174c073c090800000000000000
+      internalID: -8015438922776123132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_107
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 64
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c063abfbffca9960800000000000000
+      internalID: 7609623201561403592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_108
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 54
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14614301a2f7b47c0800000000000000
+      internalID: -4086032418271390143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_109
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 70
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829134433fea46990800000000000000
+      internalID: -7393592328658413272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_110
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 54
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8235aa4434d6860f0800000000000000
+      internalID: -1123527971346689240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_111
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 45
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5196a7df804d4e710800000000000000
+      internalID: 1721734092639856917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_112
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca61f268e4b0a3fc0800000000000000
+      internalID: -3514484127322663252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_113
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 48
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ce51725d7fe3fe0800000000000000
+      internalID: -1207255155232871323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_114
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 28
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774a833b96a3cd8b0800000000000000
+      internalID: -5126158050201656201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_115
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 26
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa6555b97e5c2600800000000000000
+      internalID: 444834340029164198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_116
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 22
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95e1e09d012fe420800000000000000
+      internalID: 2661382246948267419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_117
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 28
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa69b12f9e8179f0800000000000000
+      internalID: -472439671780447500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_118
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 0
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb7c1f77e0f47170800000000000000
+      internalID: 8175424100644977640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_119
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 15
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6868af8ec7b5f8a30800000000000000
+      internalID: 4219691967912248966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_120
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 10
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6b38ab68d7fd410800000000000000
+      internalID: 1504058818173318833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_121
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1002a28b7af218a50800000000000000
+      internalID: 6521546132805001217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_walk1_122
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 0
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4409b4f3670fc39f0800000000000000
+      internalID: -487250269004132284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cat_walk1_0: 5459970975151247166
+      cat_walk1_1: -4522309961795860270
+      cat_walk1_10: 1723268308122895299
+      cat_walk1_100: 7290101801691829477
+      cat_walk1_101: -1107242630866432004
+      cat_walk1_102: 5953880816734686060
+      cat_walk1_103: -1754710854827217565
+      cat_walk1_104: 8953745973312304356
+      cat_walk1_105: 4989352385044590406
+      cat_walk1_106: -8015438922776123132
+      cat_walk1_107: 7609623201561403592
+      cat_walk1_108: -4086032418271390143
+      cat_walk1_109: -7393592328658413272
+      cat_walk1_11: -4196487363668551244
+      cat_walk1_110: -1123527971346689240
+      cat_walk1_111: 1721734092639856917
+      cat_walk1_112: -3514484127322663252
+      cat_walk1_113: -1207255155232871323
+      cat_walk1_114: -5126158050201656201
+      cat_walk1_115: 444834340029164198
+      cat_walk1_116: 2661382246948267419
+      cat_walk1_117: -472439671780447500
+      cat_walk1_118: 8175424100644977640
+      cat_walk1_119: 4219691967912248966
+      cat_walk1_12: -5258389207002386267
+      cat_walk1_120: 1504058818173318833
+      cat_walk1_121: 6521546132805001217
+      cat_walk1_122: -487250269004132284
+      cat_walk1_13: -1039298821862261595
+      cat_walk1_14: -5340438141884086677
+      cat_walk1_15: -5786017790248007696
+      cat_walk1_16: -8631475869892033664
+      cat_walk1_17: 4499643647119261759
+      cat_walk1_18: 9214453640192611963
+      cat_walk1_19: 5636858271318666546
+      cat_walk1_2: 2550151089398987990
+      cat_walk1_20: 1410091885199709008
+      cat_walk1_21: -5511490194973837424
+      cat_walk1_22: 6118602659032693754
+      cat_walk1_23: -536969286622648689
+      cat_walk1_24: 3359518340232443103
+      cat_walk1_25: -4186294614416899293
+      cat_walk1_26: 475579801200025954
+      cat_walk1_27: 8366762140924102864
+      cat_walk1_28: -1452519251213901938
+      cat_walk1_29: -2528324542680427093
+      cat_walk1_3: 4780260491013256965
+      cat_walk1_30: -5061667813295243336
+      cat_walk1_31: -4973673663384569840
+      cat_walk1_32: 6881950348722039859
+      cat_walk1_33: -7649211168615024947
+      cat_walk1_34: 2036594835611538617
+      cat_walk1_35: 5187687109579190806
+      cat_walk1_36: 1955749734732230730
+      cat_walk1_37: -8718457444752301276
+      cat_walk1_38: -6172719747513958744
+      cat_walk1_39: 7909738345703835738
+      cat_walk1_4: 5730199126710167273
+      cat_walk1_40: -6476477447852237127
+      cat_walk1_41: 4561037383121267144
+      cat_walk1_42: -8914334288183268132
+      cat_walk1_43: -3044686108102188335
+      cat_walk1_44: -2145183110774508042
+      cat_walk1_45: -4318945028044836020
+      cat_walk1_46: 5694184680173770821
+      cat_walk1_47: 3063096997931121523
+      cat_walk1_48: -1599138023336877629
+      cat_walk1_49: 4025418177246389035
+      cat_walk1_5: -4933951201690676175
+      cat_walk1_50: -8457232176952121305
+      cat_walk1_51: 3037826402034890506
+      cat_walk1_52: 532866178992959497
+      cat_walk1_53: 1692593874975499240
+      cat_walk1_54: -5025118719037210051
+      cat_walk1_55: -4525882220986873099
+      cat_walk1_56: 7877099939115346954
+      cat_walk1_57: 2855047944624424153
+      cat_walk1_58: -913052143507597008
+      cat_walk1_59: 4975290430556709322
+      cat_walk1_6: 6734086870609848828
+      cat_walk1_60: -1991359522173277714
+      cat_walk1_61: -8522641653727375807
+      cat_walk1_62: 4131729638891406298
+      cat_walk1_63: -2703401334472159686
+      cat_walk1_64: 602784117312213972
+      cat_walk1_65: -5516196490244505324
+      cat_walk1_66: -7366495787041810575
+      cat_walk1_67: -6567944011915902841
+      cat_walk1_68: -2463395138068149821
+      cat_walk1_69: -5107944997470634833
+      cat_walk1_7: 8592131828411486673
+      cat_walk1_70: 3920516535544023831
+      cat_walk1_71: -7845614739605585997
+      cat_walk1_72: -5543295215386552883
+      cat_walk1_73: 1970863482735987211
+      cat_walk1_74: -4268830742511586516
+      cat_walk1_75: -4799062840467438069
+      cat_walk1_76: 1623100424467496829
+      cat_walk1_77: 2088950688884138320
+      cat_walk1_78: -3348445678944205164
+      cat_walk1_79: -7082024634272558591
+      cat_walk1_8: -6111631805617146235
+      cat_walk1_80: -815036468062587285
+      cat_walk1_81: 170786278081362442
+      cat_walk1_82: 4529071297528470498
+      cat_walk1_83: 2782469094489776972
+      cat_walk1_84: 6698836294193106124
+      cat_walk1_85: 463697458751942804
+      cat_walk1_86: -8622970188210716364
+      cat_walk1_87: -8740457672093347760
+      cat_walk1_88: 2312496906059413399
+      cat_walk1_89: -8961260503970280608
+      cat_walk1_9: 817895969172345691
+      cat_walk1_90: -8478959798839869748
+      cat_walk1_91: -5887772525748107147
+      cat_walk1_92: -6913642011192361759
+      cat_walk1_93: 3561754636302442290
+      cat_walk1_94: -6540343234984768656
+      cat_walk1_95: 8148206440265742635
+      cat_walk1_96: -8018967186615396311
+      cat_walk1_97: -4107947669067968507
+      cat_walk1_98: -5571154607102056776
+      cat_walk1_99: -8517254751468259008
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
